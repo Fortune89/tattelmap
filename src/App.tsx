@@ -1,4 +1,3 @@
-
 import Footer from './components/Footer'
 import universityPhoto from './images/loughborough-university.jpg'
 import townPhoto from './images/loughborough-town.jpg'
@@ -8,6 +7,7 @@ import Explore from './Explore'
 import About from './About'
 import Register from './Register'
 import Login from './Login'
+import NotFound from './NotFound'
 import './App.css'
 import Navbar from './components/Navbar'
 
@@ -74,6 +74,8 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/register" element={<Register />} />
         <Route path="/login" element={<Login />} />
+        {/* Shows for any unknown address, keep this last */}
+        <Route path="*" element={<NotFound />} />
       </Routes>
 
       <Footer />
