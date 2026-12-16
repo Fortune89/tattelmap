@@ -15,6 +15,11 @@ function Register() {
     e.preventDefault()
     setMessage('')
 
+    if (!supabase) {
+      setMessage('Sign in is unavailable right now.')
+      return
+    }
+
     if (password !== confirmPassword) {
       setMessage('Passwords do not match.')
       return
@@ -93,7 +98,8 @@ function Register() {
               type={showConfirmPassword ? 'text' : 'password'}
               placeholder="Confirm Password"
               value={confirmPassword}
-              onChange={(e) => setConfirmPassword(e.target.value)}
+              onChange={(e) =>
+                setConfirmPassword(e.target.value)}
               required
             />
 

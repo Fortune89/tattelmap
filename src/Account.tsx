@@ -9,6 +9,11 @@ function Account() {
 
   useEffect(() => {
     const getUser = async () => {
+      if (!supabase) {
+        navigate('/login')
+        return
+      }
+
       const { data } = await supabase.auth.getUser()
 
       if (!data.user) {
@@ -23,6 +28,11 @@ function Account() {
   }, [navigate])
 
   const handleLogout = async () => {
+    if (!supabase) {
+      navigate('/login')
+      return
+    }
+
     await supabase.auth.signOut()
     navigate('/login')
   }

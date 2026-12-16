@@ -14,6 +14,11 @@ function Login() {
     e.preventDefault()
     setMessage('')
 
+    if (!supabase) {
+      setMessage('Sign in is unavailable right now.')
+      return
+    }
+
     const { error } = await supabase.auth.signInWithPassword({
       email,
       password,
