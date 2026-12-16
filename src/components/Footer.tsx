@@ -10,7 +10,6 @@ function Footer() {
         <h3>Get in touch</h3>
 
         <p>Email: fortune.okundaye@tattel.co.uk</p>
-        <p>Contact: 07438732182</p>
       </div>
 
       <div className="footer-bottom">

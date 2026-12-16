@@ -181,15 +181,51 @@ function Explore() {
                   }}
                 />
 
+                <a
+                  href="/nina-cafe/32253.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: 'block',
+                    marginTop: '10px',
+                    padding: '10px',
+                    backgroundColor: '#48263F',
+                    color: 'white',
+                    borderRadius: '8px',
+                    textDecoration: 'none',
+                    fontWeight: 'bold',
+                  }}
+                >
+                  View café front
+                </a>
+
                 <img
                   src="/nina-cafe/32254.jpg"
                   alt="Inside Nina Café with seasonal decorations"
                   style={{
                     width: '100%',
                     borderRadius: '8px',
-                    marginTop: '8px',
+                    marginTop: '12px',
                   }}
                 />
+
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Nina%20Coffee%2C%2032%20High%20Street%2C%20Loughborough%20LE11%202PZ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: 'block',
+                    marginTop: '12px',
+                    padding: '10px',
+                    backgroundColor: '#742C3A',
+                    color: 'white',
+                    borderRadius: '8px',
+                    textDecoration: 'none',
+                    fontWeight: 'bold',
+                  }}
+                >
+                  Find Nina Café on Google Maps
+                </a>
               </div>
             </Popup>
           </Marker>

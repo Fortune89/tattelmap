@@ -1,5 +1,5 @@
 
-import { useState } from 'react'
+import { useState, type FormEvent } from 'react'
 import { supabase } from './lib/supabaseClient'
 
 function Register() {
@@ -8,8 +8,10 @@ function Register() {
   const [password, setPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
   const [message, setMessage] = useState('')
+  const [showPassword, setShowPassword] = useState(false)
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false)
 
-  const handleRegister = async (e: React.FormEvent) => {
+  const handleRegister = async (e: FormEvent) => {
     e.preventDefault()
     setMessage('')
 
@@ -34,7 +36,9 @@ function Register() {
     if (error) {
       setMessage(error.message)
     } else {
-      setMessage('Registration successful! Please check your email to confirm your account.')
+      setMessage(
+        'Registration successful! Please check your email to confirm your account.'
+      )
     }
   }
 
@@ -42,7 +46,9 @@ function Register() {
     <div className="register-page">
       <div className="register-welcome">
         <h1>Welcome To ExploreLboro</h1>
-        <p>Sign up today to view and save different locations in Loughborough!</p>
+        <p>
+          Sign up today to view and save different locations in Loughborough!
+        </p>
       </div>
 
       <div className="register-form">
@@ -65,21 +71,41 @@ function Register() {
             required
           />
 
-          <input
-            type="password"
-            placeholder="Password"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            required
-          />
+          <div className="password-field">
+            <input
+              type={showPassword ? 'text' : 'password'}
+              placeholder="Password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              required
+            />
 
-          <input
-            type="password"
-            placeholder="Confirm Password"
-            value={confirmPassword}
-            onChange={(e) => setConfirmPassword(e.target.value)}
-            required
-          />
+            <button
+              type="button"
+              onClick={() => setShowPassword(!showPassword)}
+            >
+              {showPassword ? 'Hide' : 'Show'}
+            </button>
+          </div>
+
+          <div className="password-field">
+            <input
+              type={showConfirmPassword ? 'text' : 'password'}
+              placeholder="Confirm Password"
+              value={confirmPassword}
+              onChange={(e) => setConfirmPassword(e.target.value)}
+              required
+            />
+
+            <button
+              type="button"
+              onClick={() =>
+                setShowConfirmPassword(!showConfirmPassword)
+              }
+            >
+              {showConfirmPassword ? 'Hide' : 'Show'}
+            </button>
+          </div>
 
           <button type="submit">Sign Up</button>
         </form>

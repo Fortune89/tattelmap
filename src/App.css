@@ -465,7 +465,6 @@ body {
   }
 }
 
-
 /* ========================================
    Registration Page
 ======================================== */
@@ -617,7 +616,10 @@ body {
   }
 }
 
-/* Not found page */
+/* ========================================
+   Not Found Page
+======================================== */
+
 .not-found {
   text-align: center;
   padding: 100px 24px;
@@ -637,6 +639,7 @@ body {
 }
 
 /* Home button */
+
 .not-found-link {
   display: inline-block;
   padding: 14px 28px;
@@ -651,4 +654,37 @@ body {
   background-color: #68465F;
 }
 
+/* ========================================
+   Password show/hide styling
+======================================== */
 
+.password-field {
+  position: relative;
+  width: 100%;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 65px;
+  box-sizing: border-box;
+}
+
+.password-field button {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: auto;
+  padding: 4px 6px;
+  margin: 0;
+  background: transparent;
+  color: #48263F;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.password-field button:hover {
+  background: transparent;
+  text-decoration: underline;
+}
