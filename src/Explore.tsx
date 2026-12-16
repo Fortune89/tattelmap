@@ -110,7 +110,7 @@ function Explore() {
         {/* Loughborough College */}
         {category === 'all' && (
           <Marker
-            position={[52.771, -1.207]}
+            position={[52.7675, -1.2205]}
             icon={createLocationIcon('College', '🎓')}
           >
             <Tooltip>
