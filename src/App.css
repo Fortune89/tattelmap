@@ -465,7 +465,6 @@ body {
   }
 }
 
-
 /* ========================================
    Registration Page
 ======================================== */
@@ -617,7 +616,47 @@ body {
   }
 }
 
-/* Password show/hide styling */
+/* ========================================
+   Not Found Page
+======================================== */
+
+.not-found {
+  text-align: center;
+  padding: 100px 24px;
+}
+
+.not-found h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3.5rem;
+  color: #48263F;
+  margin-bottom: 15px;
+}
+
+.not-found p {
+  font-size: 1.2rem;
+  color: #48263F;
+  margin-bottom: 30px;
+}
+
+/* Home button */
+
+.not-found-link {
+  display: inline-block;
+  padding: 14px 28px;
+  background-color: #48263F;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+.not-found-link:hover {
+  background-color: #68465F;
+}
+
+/* ========================================
+   Password show/hide styling
+======================================== */
 
 .password-field {
   position: relative;

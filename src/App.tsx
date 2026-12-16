@@ -9,6 +9,7 @@ import Explore from './Explore'
 import About from './About'
 import Register from './Register'
 import Login from './Login'
+import NotFound from './NotFound'
 import './App.css'
 import Navbar from './components/Navbar'
 
@@ -76,6 +77,9 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/login" element={<Login />} />
         <Route path="/account" element={<Account />} />
+
+        {/* Shows for any unknown address, keep this last */}
+        <Route path="*" element={<NotFound />} />
       </Routes>
 
       <Footer />
