@@ -149,8 +149,8 @@ function Explore() {
           </Marker>
         )}
 
-        {/* Nina Café — visible at zoom level 15 or higher */}
-        {zoom >= 15 && (category === 'all' || category === 'cafes') && (
+        {/* Nina Café: always on Cafés, zoom 15+ on All Places */}
+          {(category === 'cafes' || (category === 'all' && zoom >= 15)) && (
           <Marker
             position={[52.77148, -1.20545]}
             icon={createLocationIcon('Nina Café', '☕')}
@@ -195,8 +195,8 @@ function Explore() {
           </Marker>
         )}
 
-        {/* Sock Gallery — visible at zoom level 15 or higher */}
-        {zoom >= 15 && (category === 'all' || category === 'arts') && (
+        {/* Sock Gallery: always on Arts, zoom 15+ on All Places */}
+          {(category === 'arts' || (category === 'all' && zoom >= 15)) && (
           <Marker
             position={[52.77086, -1.20638]}
             icon={createLocationIcon('Sock Gallery', '🎨')}
