@@ -58,6 +58,9 @@ function Explore() {
         <button onClick={() => setCategory('shopping')}>
           🛍️ Shopping
         </button>
+        <button onClick={() => setCategory('services')}>
+          🏦 Essentials
+        </button>
       </div>
 
       <MapContainer
@@ -279,6 +282,47 @@ function Explore() {
               </div>
             </Popup>
           </Marker>
+            {/* Tesco Extra: always on Shopping, zoom 15+ on All Places */}
+          {(category === 'shopping' || (category === 'all' && zoom >= 15)) && (
+          <Marker
+            position={[52.7587, -1.209]}
+            icon={createLocationIcon('Tesco Extra', '🛒')}
+          >
+            <Tooltip>
+              🛒 Tesco Extra
+            <br />
+              Park Road, LE11 2EX
+            </Tooltip>
+          </Marker>
+          )}
+
+{/* Boots: always on Essentials, zoom 16+ on All Places */}
+{(category === 'services' || (category === 'all' && zoom >= 16)) && (
+  <Marker
+    position={[52.7718, -1.2068]}
+    icon={createLocationIcon('Boots', '💊')}
+  >
+    <Tooltip>
+      💊 Boots Pharmacy
+      <br />
+      12 Market Place, LE11 3EQ
+    </Tooltip>
+  </Marker>
+)}
+
+{/* Lloyds Bank: always on Essentials, zoom 16+ on All Places */}
+{(category === 'services' || (category === 'all' && zoom >= 16)) && (
+  <Marker
+    position={[52.7718, -1.2059]}
+    icon={createLocationIcon('Lloyds Bank', '🏦')}
+  >
+    <Tooltip>
+      🏦 Lloyds Bank
+      <br />
+      37/38 High Street, LE11 2QG
+    </Tooltip>
+  </Marker>
+)}
         )}
       </MapContainer>
     </div>
